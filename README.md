@@ -34,16 +34,16 @@ public:
     };
 
     bool siempreAprendiendo = true;
-    bool cafeNecesario = true;
+    bool cigarroNecesario = true;
 
     string objetivoActual =
-        "Convertir la curiosidad en proyectos";
+        "Crear nuevos proyectos";
 };
 ```
 
 - Estudiante de programación
 - Aprendiendo **Python**
-- Aprendiendo **Java**
+- Con conocimientos de **Java**
 - Con conocimientos de **C++**
 - Experimentando un poco con **HTML y CSS**
 - Me interesa **Linux**
