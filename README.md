@@ -71,18 +71,6 @@ public:
 
 ---
 
-## Estadísticas de GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Davidav21&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10"/>
-</p>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Davidav21&layout=compact&theme=tokyonight&hide_border=true&border_radius=10"/>
-</p>
-
----
-
 ## Zona de videojuegos
 
 <p align="center">
